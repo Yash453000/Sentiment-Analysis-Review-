@@ -1,0 +1,6 @@
+flask
+beautifulsoup4
+requests
+textblob
+selenium
+webdriver-manager
